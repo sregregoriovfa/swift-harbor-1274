@@ -1,0 +1,30 @@
+# swift-harbor-1274
+
+Maintaining a tiny database and documenting the mess. Logs are my diary.
+
+拿来练手的小仓库
+
+## 用法
+
+```bash
+cat data.txt | node index.js
+```
+
+输出：
+
+```
+   3  error: timeout
+   1  warn: retry
+---
+2 unique / 4 lines
+```
+
+## 待办
+
+- [ ] 加个配置文件
+- [ ] 加进度显示
+- [ ] 补点测试
+
+## License
+
+MIT
